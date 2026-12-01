@@ -1,0 +1,75 @@
+@use "scss" as *;
+body {
+    margin: 0;
+    padding: 0;
+    background-color: $background-color;
+    font-family: Arial, sans-serif;
+}
+.login-container {
+    min-height: 100vh;
+    @include flex-center;
+    padding: 20px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 420px;
+    background-color: $white;
+    padding: spacing(5);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+
+    h1 {
+        color: $primary-color;
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+
+    .subtitle {
+        color: $text-color;
+        margin-bottom: 30px;
+    }
+}
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+
+    label {
+        display: block;
+        color: $primary-color;
+        margin-bottom: 8px;
+        font-weight: bold;
+    }
+
+    input {
+        width: 100%;
+        padding: 13px;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        font-size: 15px;
+        box-sizing: border-box;
+        outline: none;
+
+        &:focus {
+            border-color: $primary-color;
+            box-shadow: 0 0 5px rgba(89, 59, 74, 0.2);
+        }
+    }
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: $primary-color;
+    color: $white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+        background-color: darken($primary-color, 10%);
+    }
+}

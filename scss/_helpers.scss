@@ -1,0 +1,14 @@
+$primary-color: #593b4a;
+$background-color: #f7e8e8;
+$text-color: #333333;
+$white: #ffffff;
+
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@function spacing($value) {
+    @return $value * 8px;
+}
